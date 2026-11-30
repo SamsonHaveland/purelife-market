@@ -250,7 +250,8 @@
        "accessed": "2026-11-29",
        "finding": "Not a named fragrance allergen (26 legacy + 2023/1545 entries)"
       }
-     ]
+     ],
+     "unconfirmed": true
     },
     {
      "inci": "Octyldodecanol",
@@ -434,7 +435,8 @@
        "accessed": "2026-11-29",
        "finding": "Not a named fragrance allergen (26 legacy + 2023/1545 entries)"
       }
-     ]
+     ],
+     "unconfirmed": true
     },
     {
      "inci": "Zinc Ricinoleate",

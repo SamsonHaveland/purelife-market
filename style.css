@@ -57,3 +57,4 @@ main>h1:first-child~p{max-width:720px}
 .ings{border-collapse:collapse;width:100%;font-size:14px}.ings th{text-align:left;font-weight:500;border-bottom:1px solid var(--ink);padding:8px 12px 8px 0}
 .ings td{border-bottom:1px solid var(--line);padding:10px 12px 10px 8px;vertical-align:top}
 .ing-ok td:first-child{border-left:4px solid #4A6618}.ing-flag td:first-child{border-left:4px solid var(--amber)}.ing-unk td:first-child{border-left:4px solid var(--stone)}
+.crumb{margin-top:40px}

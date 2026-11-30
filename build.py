@@ -132,6 +132,8 @@ def ingredient_rows(ev):
     rows = []
     for i in ev["ingredients"]:
         flags = [t for k, fn in FLAG_TEXT.items() if (t := fn(i.get(k)))]
+        if i.get("unconfirmed"):
+            flags = ["Possible microplastic, not yet confirmed (scored cautiously)"]
         srcs = " ".join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s["name"])}</a>' for s in i.get("sources", []))
         status = "flag" if flags else ("ok" if i.get("matched") else "unk")
         txt = "; ".join(flags) if flags else ("No restriction found" if i.get("matched") else "Not found in evaluated sources")
@@ -197,7 +199,7 @@ Scored with PureLife Score v{pls.VERSION}.</p>
             detail = "<section><h2>What we found</h2><p>Not scored yet.</p></section>"
         page(f"/products/{p['slug']}/", f'{p["brand"]} {p["name"]}: PureLife Score and ingredients | purelife.market',
              f'{p["brand"]} {p["name"]}: PureLife Score, every ingredient checked, and where to buy.', f"""
-{draft}<p class="label"><a href="/category/{p['category']}/">{CATS[p['category']][0]}</a> &middot; {e(p['brand'])}</p>
+{draft}<p class="label crumb"><a href="/category/{p['category']}/">{CATS[p['category']][0]}</a> &middot; {e(p['brand'])}</p>
 <h1>{e(p['name'])}</h1><div class="score-row">{badge(p, 'lg')}</div>
 {f'<p class="sub">{e(p["blurb"])}</p>' if p.get("blurb") else ''}
 <section>{buy(p)}</section>{detail}""", noindex=not p["public"])
