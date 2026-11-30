@@ -1,0 +1,1386 @@
+{
+ "products": [
+  {
+   "slug": "davids-whitening-antiplaque-toothpaste",
+   "leave_on": false,
+   "parfum_undisclosed": false,
+   "certs": [],
+   "obf_verified": false,
+   "ingredient_list_source": "https://www.davids-usa.com/products/davids-premium-natural-toothpaste-5-25-oz",
+   "ingredient_list_checked": "2026-11-30",
+   "ingredient_list_matches_expected": true,
+   "notes": "Page titles the product 'Davids premium toothpaste / peppermint'. Badges shown: EWG Verified, Leaping Bunny, Vegan (none in the allowed cert set). Ingredients page https://davids-usa.com/pages/our-ingredients gives no concentrations.",
+   "ingredients": [
+    {
+     "inci": "Calcium Carbonate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Annex IV/124 lists it as colourant CI 77220 (an allowed-colourant listing, not a restriction); here it is used as an abrasive.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=calcium+carbonate",
+       "accessed": "2026-11-30",
+       "finding": "No Annex II/III entry. Annex IV/124 (CI 77220, allowed colourant)."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Water",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label: 'purified water'; EU INCI 'Aqua'.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=aqua",
+       "accessed": "2026-11-30",
+       "finding": "AQUA (CAS 7732-18-5): no EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Sodium Bicarbonate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=sodium+bicarbonate",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Glycerin",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "Label 'vegetable glycerin'; brand page says it is 'processed to food grade'. Health Canada condition is a DEG-purity requirement, not a concentration limit; compliance can't be verified from the label, so restricted='unknown'. No EU annex entry. Health Canada entry is a raw-material purity rule, not a concentration limit, so no deduction under PLS v0.1 Category B.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=glycerin",
+       "accessed": "2026-11-30",
+       "finding": "GLYCERIN (CAS 56-81-5): no EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "RESTRICTED entry 'Glycerin 56-81-5': no max concentration; condition: manufacturers of oral and leave-on products must ensure the raw material meets an accepted pharmacopoeia spec for diethylene glycol (DEG) impurities (e.g. USP monograph). Label/brand pages do not state pharmacopoeia grade."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Hydrated Silica",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Inorganic; not an organic synthetic polymer, so not assessed under 2023/2055. Brand says the particles are ultrafine; no nano claim checked.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=hydrated+silica",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record (the only hit was TiO2 nano, VI/27a: a false match)."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Xylitol",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=xylitol",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Sodium Cocoyl Glutamate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=sodium+cocoyl+glutamate",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record (the III/62 trialkylamines hit is a text false match)."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Carrageenan",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Natural seaweed polysaccharide, not chemically modified (brand: food grade, not poligeenan). The 2023/2055 recitals exclude natural polymers that are not chemically modified.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=carrageenan",
+       "accessed": "2026-11-30",
+       "finding": "CARRAGEENAN (CAS 9000-07-1): no EU annex record (the III/62 hit is a false match)."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "EU microplastics restriction 2023/2055 (Commission page + adopted regulation recitals)",
+       "url": "https://single-market-economy.ec.europa.eu/system/files/2023-09/C_2023_6419_F1_COMMISSION_REGULATION_UNDER_ECT_EN_V5_P1_2620969.PDF",
+       "accessed": "2026-11-30",
+       "finding": "Recitals 11 and 44: natural polymers not chemically modified, and degradable/soluble polymers, are excluded from 'synthetic polymer microparticles'. The EC page (https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en) confirms that natural, biodegradable or water-soluble materials are not regarded as microplastics. The Annex XVII entry text itself was not read (EUR-Lex unreachable)."
+      }
+     ]
+    },
+    {
+     "inci": "Mentha Piperita Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": "above",
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "EU 2023/1545 fragrance allergen named on the label (Annex III/361). Concentration undisclosed, so allergen is left null (schema has no 'unknown'). Not on the Health Canada Hotlist. Named EU fragrance allergen (Reg. 2023/1545); rinse-off deduction applies.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=mentha+piperita+oil",
+       "accessed": "2026-11-30",
+       "finding": "Annex III/361 (allergen labelling entry, Reg. 2023/1545); no maximum concentration."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "EU fragrance allergens Reg. (EU) 2023/1545 - Annex III entry via cosingchecker mirror",
+       "url": "https://cosingchecker.com/annex/iii/iii-361-mentha-piperita-oil/",
+       "accessed": "2026-11-30",
+       "finding": "Annex III entry set by Reg. (EU) 2023/1545: must be labelled when >0.001% leave-on / >0.01% rinse-off. Label names it; concentration not disclosed, so above/below threshold cannot be determined."
+      },
+      {
+       "name": "SGS summary of 2023/1545 additions (secondary) + EC allergen-labelling page",
+       "url": "https://www.sgs.com/en-hk/news/2023/10/eu-expands-the-list-of-fragrance-allergens-in-cosmetic-products",
+       "accessed": "2026-11-30",
+       "finding": "Listed as a 'New' allergen. EC page (https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) confirms thresholds and dates (new products 31 Jul 2026; existing by 31 Jul 2028) but does not list names. EUR-Lex was not reachable (empty bot-challenge reply)."
+      },
+      {
+       "name": "IFRA Standards, 51st Amendment (full compilation PDF)",
+       "url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf",
+       "accessed": "2026-11-30",
+       "finding": "No IFRA Standard for this material in the 51st Amendment (in force); 52nd Amendment not yet notified (expected Jan 2027). Material used as flavour in an oral product."
+      }
+     ]
+    },
+    {
+     "inci": "Mentha Viridis Leaf Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": "above",
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "EU 2023/1545 fragrance allergen named on the label (Annex III/362, spearmint oil). Concentration undisclosed, so allergen is left null. Named EU fragrance allergen (Reg. 2023/1545); rinse-off deduction applies.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=mentha+viridis+leaf+oil",
+       "accessed": "2026-11-30",
+       "finding": "Annex III/362 (allergen labelling entry, Reg. 2023/1545); no maximum concentration."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "EU fragrance allergens Reg. (EU) 2023/1545 - Annex III entry via cosingchecker mirror",
+       "url": "https://cosingchecker.com/annex/iii/iii-362-mentha-viridis-leaf-oil/",
+       "accessed": "2026-11-30",
+       "finding": "Annex III entry set by Reg. (EU) 2023/1545: must be labelled when >0.001% leave-on / >0.01% rinse-off. Label names it; concentration not disclosed, so above/below threshold cannot be determined."
+      },
+      {
+       "name": "SGS summary of 2023/1545 additions (secondary) + EC allergen-labelling page",
+       "url": "https://www.sgs.com/en-hk/news/2023/10/eu-expands-the-list-of-fragrance-allergens-in-cosmetic-products",
+       "accessed": "2026-11-30",
+       "finding": "Listed as a 'New' allergen. EC page (https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) confirms thresholds and dates (new products 31 Jul 2026; existing by 31 Jul 2028) but does not list names. EUR-Lex was not reachable (empty bot-challenge reply)."
+      },
+      {
+       "name": "IFRA Standards, 51st Amendment (full compilation PDF)",
+       "url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf",
+       "accessed": "2026-11-30",
+       "finding": "No IFRA Standard for this material in the 51st Amendment (in force); 52nd Amendment not yet notified (expected Jan 2027). Material used as flavour in an oral product."
+      }
+     ]
+    },
+    {
+     "inci": "Pimpinella Anisum Seed Extract",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Anethole (a constituent) is a 2023/1545 allergen but isn't named on the label, so not flagged. Pimpinella anisum is not in the SGS list of 2023/1545 additions.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=pimpinella+anisum+seed+extract",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "IFRA Standards, 51st Amendment (full compilation PDF)",
+       "url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf",
+       "accessed": "2026-11-30",
+       "finding": "No IFRA Standard for this material in the 51st Amendment (in force); 52nd Amendment not yet notified (expected Jan 2027). Material used as flavour in an oral product."
+      }
+     ]
+    },
+    {
+     "inci": "Gaultheria Procumbens Leaf Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": "unknown",
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 2,
+     "cosmos_raw": false,
+     "notes": "Wintergreen oil is mostly methyl salicylate (SCCS/1633/21 says up to 99%). Methyl salicylate: EU Annex III/324 (Reg. (EU) 2024/996) max 2.52% in toothpaste (the only product type allowed for children under 6); Health Canada Hotlist max 1%. Label gives no concentration, so restricted='unknown'. The mirror flags the entry 'CMR'. Methyl salicylate is also a 2023/1545 allergen, but the label names wintergreen oil, not methyl salicylate, so allergen is not flagged (as instructed). No 2023/1545 entry for Gaultheria oil itself.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=gaultheria+procumbens+leaf+oil",
+       "accessed": "2026-11-30",
+       "finding": "GAULTHERIA PROCUMBENS LEAF OIL (CAS 90045-28-6) is not itself named in Annexes II-VI; its main constituent methyl salicylate is Annex III/324."
+      },
+      {
+       "name": "EU Annex III/324 methyl salicylate - ECHA cosmetics restricted substances",
+       "url": "https://echa.europa.eu/cs/cosmetics-restricted-substances/-/legislationlist/substance/external/100.003.925",
+       "accessed": "2026-11-30",
+       "finding": "Ref 324: Toothpaste max 2.52%; mouthwash 0.6% (>10 y and adults) / 0.1% (6-10 y); mouth spray 0.65%. Not for under-6 preparations except toothpaste. Label when >0.01% in rinse-off. Amended by Reg. (EU) 2024/996."
+      },
+      {
+       "name": "EU Annex III/324 via cosingchecker mirror",
+       "url": "https://cosingchecker.com/annex/iii/iii-324-methyl-salicylate/",
+       "accessed": "2026-11-30",
+       "finding": "Same limits (k) Toothpaste 2.52%; entry flagged CMR on mirror."
+      },
+      {
+       "name": "SCCS opinion SCCS/1633/21 on methyl salicylate",
+       "url": "https://health.ec.europa.eu/publications/methyl-salicylate-methyl-2-hydroxybenzoate_en",
+       "accessed": "2026-11-30",
+       "finding": "Safe up to the concentrations in the dossier; weak skin sensitiser; methyl salicylate from wintergreen oil (up to 99%) must be counted."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Gaultheria/wintergreen not named; RESTRICTED entry 'Methyl salicylate 119-36-8' max 1% (no conditions listed)."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "IFRA Standards, 51st Amendment (full compilation PDF)",
+       "url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf",
+       "accessed": "2026-11-30",
+       "finding": "No IFRA Standard for methyl salicylate or wintergreen oil in the 51st Amendment; 52nd not yet notified."
+      }
+     ]
+    },
+    {
+     "inci": "Stevia Rebaudiana Leaf Extract",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label: 'stevia (leaf extract)'.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=stevia+rebaudiana+leaf+extract",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dr-bronners-all-one-peppermint-toothpaste",
+   "leave_on": false,
+   "parfum_undisclosed": false,
+   "certs": [],
+   "obf_verified": false,
+   "ingredient_list_source": "https://www.drbronner.com/products/peppermint-all-one-toothpaste.js",
+   "ingredient_list_checked": "2026-11-30",
+   "ingredient_list_matches_expected": true,
+   "notes": "The product HTML page was blocked (permission not granted), so the list was read from the same product's official Shopify JSON endpoint on drbronner.com. 'Ingredients explained' page: 70% organic; mentions Regenerative Organic Certified oils (not in the allowed cert set).",
+   "ingredients": [
+    {
+     "inci": "Glycerin",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "Label: 'Organic Glycerin, sourced from organic soy'. Health Canada condition is a DEG-purity requirement, not a concentration limit; compliance can't be verified from the label, so restricted='unknown'. No EU annex entry. Health Canada entry is a raw-material purity rule, not a concentration limit, so no deduction under PLS v0.1 Category B.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=glycerin",
+       "accessed": "2026-11-30",
+       "finding": "GLYCERIN: no EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "RESTRICTED entry 'Glycerin 56-81-5': no max concentration; condition: manufacturers of oral and leave-on products must ensure the raw material meets an accepted pharmacopoeia spec for diethylene glycol (DEG) impurities (e.g. USP monograph). Label/brand pages do not state pharmacopoeia grade."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Aloe Barbadensis Leaf Juice",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=aloe+barbadensis+leaf+juice",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Hydrated Silica",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Inorganic; not assessed under 2023/2055.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=hydrated+silica",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record (the TiO2 nano hit is a false match)."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Calcium Carbonate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Annex IV/124 (CI 77220) is an allowed-colourant listing, not a restriction.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=calcium+carbonate",
+       "accessed": "2026-11-30",
+       "finding": "No Annex II/III entry; Annex IV/124 CI 77220."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Xanthan Gum",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Microbial (fermentation) polysaccharide, not chemically modified, and water-soluble. Both are exclusion grounds in the 2023/2055 recitals.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=xanthan+gum",
+       "accessed": "2026-11-30",
+       "finding": "XANTHAN GUM (CAS 11138-66-2): no EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "EU microplastics restriction 2023/2055 (Commission page + adopted regulation recitals)",
+       "url": "https://single-market-economy.ec.europa.eu/system/files/2023-09/C_2023_6419_F1_COMMISSION_REGULATION_UNDER_ECT_EN_V5_P1_2620969.PDF",
+       "accessed": "2026-11-30",
+       "finding": "Recitals 11, 13 and 44: natural polymers not chemically modified, and water-soluble/degradable polymers, are excluded from 'synthetic polymer microparticles'. The EC page (https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en) confirms this. The Annex XVII text itself was not read (EUR-Lex unreachable)."
+      }
+     ]
+    },
+    {
+     "inci": "Sodium Bicarbonate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=sodium+bicarbonate",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Potassium Cocoate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Soap made with organic, fair-trade coconut oil.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=potassium+cocoate",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Mentha Piperita Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": "above",
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "EU 2023/1545 fragrance allergen named on the label (Annex III/361). Concentration undisclosed, so allergen is left null. Named EU fragrance allergen (Reg. 2023/1545); rinse-off deduction applies.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=mentha+piperita+oil",
+       "accessed": "2026-11-30",
+       "finding": "Annex III/361 (allergen labelling entry, Reg. 2023/1545)."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "EU fragrance allergens Reg. (EU) 2023/1545 - Annex III entry via cosingchecker mirror",
+       "url": "https://cosingchecker.com/annex/iii/iii-361-mentha-piperita-oil/",
+       "accessed": "2026-11-30",
+       "finding": "Annex III entry set by Reg. (EU) 2023/1545: must be labelled when >0.001% leave-on / >0.01% rinse-off. Label names it; concentration not disclosed, so above/below threshold cannot be determined."
+      },
+      {
+       "name": "SGS summary of 2023/1545 additions (secondary) + EC allergen-labelling page",
+       "url": "https://www.sgs.com/en-hk/news/2023/10/eu-expands-the-list-of-fragrance-allergens-in-cosmetic-products",
+       "accessed": "2026-11-30",
+       "finding": "Listed as a 'New' allergen. EC page (https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) confirms thresholds and dates (new products 31 Jul 2026; existing by 31 Jul 2028) but does not list names. EUR-Lex was not reachable (empty bot-challenge reply)."
+      },
+      {
+       "name": "IFRA Standards, 51st Amendment (full compilation PDF)",
+       "url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf",
+       "accessed": "2026-11-30",
+       "finding": "No IFRA Standard for this material in the 51st Amendment (in force); 52nd Amendment not yet notified (expected Jan 2027). Material used as flavour in an oral product."
+      }
+     ]
+    },
+    {
+     "inci": "Menthol",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": "above",
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "Label: 'Organic Mentha Arvensis (Menthol) Crystals'. EU 2023/1545 fragrance allergen (Annex III/338). Concentration undisclosed, so allergen is left null. Not on the Health Canada Hotlist. Named EU fragrance allergen (Reg. 2023/1545); rinse-off deduction applies.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=menthol",
+       "accessed": "2026-11-30",
+       "finding": "Annex III/338 Menthol (allergen labelling entry, Reg. 2023/1545); no maximum."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      },
+      {
+       "name": "EU fragrance allergens Reg. (EU) 2023/1545 - Annex III entry via cosingchecker mirror",
+       "url": "https://cosingchecker.com/annex/iii/iii-338-menthol/",
+       "accessed": "2026-11-30",
+       "finding": "Annex III entry set by Reg. (EU) 2023/1545: must be labelled when >0.001% leave-on / >0.01% rinse-off. Label names it; concentration not disclosed, so above/below threshold cannot be determined."
+      },
+      {
+       "name": "SGS summary of 2023/1545 additions (secondary) + EC allergen-labelling page",
+       "url": "https://www.sgs.com/en-hk/news/2023/10/eu-expands-the-list-of-fragrance-allergens-in-cosmetic-products",
+       "accessed": "2026-11-30",
+       "finding": "Listed as a 'New' allergen. EC page (https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/fragrance-allergens-labelling_en) confirms thresholds and dates (new products 31 Jul 2026; existing by 31 Jul 2028) but does not list names. EUR-Lex was not reachable (empty bot-challenge reply)."
+      },
+      {
+       "name": "IFRA Standards, 51st Amendment (full compilation PDF)",
+       "url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-standards---51st-amendment.pdf",
+       "accessed": "2026-11-30",
+       "finding": "No IFRA Standard for this material in the 51st Amendment (in force); 52nd Amendment not yet notified (expected Jan 2027). Material used as flavour in an oral product."
+      }
+     ]
+    },
+    {
+     "inci": "Cocos Nucifera Flour",
+     "matched": false,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "'Cocos Nucifera Flour' did not resolve in the CosIng inventory (the nearest is COCOS NUCIFERA FRUIT POWDER, which has no annex record). Identity not confirmed against CosIng, so matched=false. Not named on the Health Canada Hotlist.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=cocos+nucifera+flour",
+       "accessed": "2026-11-30",
+       "finding": "No result for 'cocos nucifera flour' or 'coconut flour'; 'cocos nucifera fruit powder' has no EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Cocos Nucifera Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=cocos+nucifera+oil",
+       "accessed": "2026-11-30",
+       "finding": "COCOS NUCIFERA OIL (CAS 8001-31-8): no EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Tocopherol",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=tocopherol",
+       "accessed": "2026-11-30",
+       "finding": "No EU annex record (the other hits are synonym false matches)."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Citric Acid",
+     "matched": true,
+     "prohibited": [],
+     "restricted": "unknown",
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "EU Annex V/59 covers 'citric acid (and) silver citrate' only, so it doesn't apply here. The Health Canada AHA entry names citric acid; concentration/pH are not disclosed (it is listed 13th of 14 ingredients), so restricted='unknown'.",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=citric+acid",
+       "accessed": "2026-11-30",
+       "finding": "No entry for citric acid alone; V/59 is the citric acid + silver citrate preservative combination only."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "RESTRICTED under 'Alpha-hydroxy acids' (citric acid named): limits are framed as 3%-30% total mono-AHA with pH conditions (category e 'any cosmetics: 3%'). Concentration and pH not disclosed."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    },
+    {
+     "inci": "Stevia Rebaudiana Leaf/Stem Extract",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "",
+     "sources": [
+      {
+       "name": "CosIng Annexes II-VI via cosingchecker.com mirror (annex files dated 02/03/2026)",
+       "url": "https://cosingchecker.com/search/?q=stevia+rebaudiana+leaf/stem+extract",
+       "accessed": "2026-11-30",
+       "finding": "STEVIA REBAUDIANA LEAF/STEM EXTRACT in the inventory; no EU annex record."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not named on the Hotlist (prohibited or restricted); page date modified 2026-11-23."
+      },
+      {
+       "name": "ECHA SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (many rows unnamed); substance not seen in the readable part. curl returned 403."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page only partly readable (subset of 121 entries); substance not seen in the readable part."
+      },
+      {
+       "name": "Japan / South Korea negative lists (via cosingchecker market matrix)",
+       "url": "https://cosingchecker.com/market-compare/",
+       "accessed": "2026-11-30",
+       "finding": "NOT CHECKED: mirror says JP and KR ingredient rules are 'source mapped; ingredient rule not imported'. Official JP/KR lists were not consulted."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
