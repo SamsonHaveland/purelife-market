@@ -1,0 +1,47 @@
+:root{--bg:#F8F6F2;--surface:#EFECE7;--ink:#1C1B18;--euc:#4D7C6F;--stone:#B5A99A;--amber:#C8882A;--red:#B34040;--line:rgba(28,27,24,.08)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 "DM Sans",system-ui,sans-serif}
+a{color:var(--euc)}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:38px;margin:0 0 12px}h2{font-size:28px;margin:0 0 16px}
+h3{font-size:20px;font-weight:500;margin:4px 0}
+h3 a{color:var(--ink);text-decoration:none}
+p,ul,table{margin:0 0 16px}ul{padding-left:20px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+main section{margin:80px 0}
+.label{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#6b655c}
+.label a{color:inherit;text-decoration:none}
+.micro{font-size:11px;font-weight:300}
+.sub{font-size:18px;max-width:640px}
+.preview-bar{background:var(--amber);color:#fff;text-align:center;font-size:13px;padding:6px}
+.head{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.logo{font-family:"DM Serif Display",Georgia,serif;font-size:28px;color:var(--ink);text-decoration:none;position:relative}
+.dot{display:inline-block;width:5px;height:5px;background:var(--euc);margin-left:2px}
+nav{display:flex;flex-wrap:wrap;gap:20px}nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{color:var(--euc)}
+.hero{padding:40px 0 0}.hero h1{font-size:52px}
+.btn{display:inline-block;background:var(--euc);color:#fff;padding:12px 22px;border-radius:2px;text-decoration:none;font-weight:500}
+.btn:hover{background:#3e675c}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.steps li{border-top:1px solid var(--ink);padding-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:20px}
+.card-score,.score-row{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.badge{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;text-decoration:none;flex:none;font-weight:600}
+.badge-sm{width:40px;height:40px;font-size:15px}.badge-lg{width:72px;height:72px;font-size:26px}
+.badge-meta{display:flex;flex-direction:column;line-height:1.3}.badge-date{font-size:11px;font-weight:300}
+.t-good{background:var(--euc)}.t-moderate{background:var(--amber)}.t-poor{background:var(--red)}.t-pending{background:var(--stone)}
+.draft-tag{font-size:12px;color:var(--amber);font-weight:500}
+.draft{border-left:4px solid var(--amber);background:var(--surface);padding:12px 16px;margin:24px 0}
+.empty{border:1px dashed var(--stone);padding:24px;border-radius:2px;max-width:640px}
+.cats{display:flex;flex-wrap:wrap;gap:12px}
+.cats a{border:1px solid var(--ink);padding:10px 18px;border-radius:2px;color:var(--ink);text-decoration:none}
+.cats a:hover{background:var(--ink);color:var(--bg)}
+.buy-off{color:#6b655c}
+.tiers td{padding:8px 24px 8px 0;border-bottom:1px solid var(--line)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+main>h1:first-child,main>.draft+p{margin-top:48px}
+main>h1:first-child~p{max-width:720px}
+.foot{border-top:1px solid var(--line);margin-top:80px;padding-top:32px;padding-bottom:48px;font-size:14px}
+.foot a{margin-right:16px}
+@media(max-width:640px){.wrap{padding:0 16px}main section{margin:48px 0}.hero h1{font-size:38px}h1{font-size:30px}}
