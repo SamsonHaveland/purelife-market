@@ -83,7 +83,7 @@ def page(path, title, desc, body, noindex=False):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}"><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css"></head><body>
 {'<div class="preview-bar">Preview build: draft products shown. Not public.</div>' if SHOW_DRAFTS else ''}
 <header class="wrap head"><a class="logo" href="/">purelife<span class="dot"></span></a>
@@ -173,11 +173,8 @@ for placement, and no score on this site is ever estimated or changed to suit a 
 
     page("/affiliate-disclosure/", "Affiliate disclosure | purelife.market", "How purelife.market earns money.", """
 <h1>Affiliate disclosure</h1>
-<p>Some links on purelife.market are affiliate links. If you click one and buy something, we may earn a commission at no
-additional cost to you.</p><p>Affiliate relationships don't influence which products we feature or the scores we report.
-Every featured product is checked in the Yuka app, and we never accept payment from brands to feature a product or improve its listing.</p>
-<p>Scores come from the Yuka app and ingredient information from the product label or Open Beauty Facts. Each score is
-dated on its product page. purelife.market is not affiliated with or endorsed by Yuka.</p>""")
+<p>purelife.market earns a commission when you buy through our links. This does not affect which products we feature — a product must score 75+ on Yuka to appear here.</p>
+<p>purelife.market is not affiliated with or endorsed by Yuka.</p>""")
 
     page("/privacy-policy/", "Privacy policy | purelife.market", "purelife.market privacy policy.", f"""
 <h1>Privacy policy</h1><p class="micro">Last updated {date.today().isoformat()}</p>
