@@ -45,3 +45,15 @@ main>h1:first-child~p{max-width:720px}
 .foot{border-top:1px solid var(--line);margin-top:80px;padding-top:32px;padding-bottom:48px;font-size:14px}
 .foot a{margin-right:16px}
 @media(max-width:640px){.logo img{height:40px}.wrap{padding:0 16px}main section{margin:48px 0}.hero h1{font-size:38px}h1{font-size:30px}}
+.btn-ghost{display:inline-block;padding:12px 22px;border:1px solid var(--ink);border-radius:2px;color:var(--ink);text-decoration:none;font-weight:500;margin-left:8px}
+.btn-ghost:hover{background:var(--surface)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.tile{display:block;border-top:2px solid var(--euc);padding:16px 0;color:var(--ink);text-decoration:none}
+.tile:hover h3{text-decoration:underline;text-decoration-color:var(--euc)}
+.tile p{color:var(--gray);font-size:15px}
+.t-ok{background:#7A8F3A}
+.prose{max-width:720px;margin-top:48px}.prose h2{margin-top:40px}.prose li{margin-bottom:6px}
+.table-wrap{overflow-x:auto}
+.ings{border-collapse:collapse;width:100%;font-size:14px}.ings th{text-align:left;font-weight:500;border-bottom:1px solid var(--ink);padding:8px 12px 8px 0}
+.ings td{border-bottom:1px solid var(--line);padding:10px 12px 10px 8px;vertical-align:top}
+.ing-ok td:first-child{border-left:4px solid #4A6618}.ing-flag td:first-child{border-left:4px solid var(--amber)}.ing-unk td:first-child{border-left:4px solid var(--stone)}
