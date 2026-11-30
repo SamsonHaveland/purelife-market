@@ -1,0 +1,1444 @@
+{
+ "products": [
+  {
+   "slug": "hibar-fragrance-free-sensitive-deodorant",
+   "leave_on": true,
+   "parfum_undisclosed": false,
+   "certs": [],
+   "obf_verified": false,
+   "ingredient_list_source": "https://hellohibar.com/products/fragrance-free-sensitive-deodorant",
+   "ingredient_list_checked": "2026-11-30",
+   "ingredient_list_matches_expected": true,
+   "ingredients": [
+    {
+     "inci": "Caprylic/Capric Triglyceride",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label adds '(Coconut Oil & Glycerin*)' as derived source. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/74816-capryliccapric-triglyceride/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 73398-61-5); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Maranta Arundinacea (Arrowroot) Root Powder",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/87014-maranta-arundinacea-root-powder/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory; 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Helianthus Annuus (Sunflower) Seed Wax",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/92561-helianthus-annuus-seed-wax/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 1286686-34-7); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Lauryl Laurate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/56969-lauryl-laurate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 13945-76-1); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Cocos Nucifera (Coconut) Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/75444-cocos-nucifera-oil/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 8001-31-8); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Butyrospermum Parkii (Shea) Butter",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/84401-butyrospermum-parkii-butter/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 194043-92-0); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Diatomaceous Earth",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Diatomaceous earth is chiefly amorphous silica from diatom frustules (CosIng description: 'siliceous frustules and fragments of various species of diatoms'). Crystalline silica / respirable dust check: no EU Cosmetics Annex II-VI entry for crystalline silica, quartz or cristobalite was found (CosIng Checker annex search for 'silica', 'crystalline', 'quartz', 'cristobalite' returned only unrelated entries); not on Health Canada Hotlist (silica, crystalline silica, quartz, cristobalite, diatomaceous, kieselguhr all absent); no match in readable SVHC/ED rows. The only crystalline-silica rule found is occupational: Directive (EU) 2017/2398 adds work involving 'respirable crystalline silica dust generated by a work process' to Directive 2004/37/EC with a workplace limit value; this is a worker-protection rule, not a cosmetic concentration limit, so restricted=null. Raw-material purity note (notes only): flux-calcined DE grades can contain crystalline silica (cristobalite); HiBAR does not state the grade, so crystalline content is unknown. Ingredient is bound in a solid wax stick, not a loose powder. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/84553-diatomaceous-earth/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 61790-53-2); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "CosIng Checker annex search (mirror) for silica / crystalline / quartz / cristobalite",
+       "url": "https://cosingchecker.com/search/silica/",
+       "accessed": "2026-11-30",
+       "finding": "No Annex II-VI entry for crystalline silica, quartz or cristobalite; hits were unrelated (e.g. fluorosilicates, nickel silicates, mineral wool, talc). Also searched /search/crystalline/, /search/quartz/, /search/cristobalite/."
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Inorganic mineral; the Commission states inorganic and natural materials are not regarded as microplastics -> outside Reg. 2023/2055."
+      },
+      {
+       "name": "Directive (EU) 2017/2398 amending Directive 2004/37/EC (carcinogens at work), legislation.gov.uk copy",
+       "url": "https://www.legislation.gov.uk/eudr/2017/2398/data.html",
+       "accessed": "2026-11-30",
+       "finding": "Recital 18: 'Respirable crystalline silica dust generated by a work process' added to Annex I of 2004/37/EC with an occupational limit value; occupational rule, not a cosmetics restriction."
+      }
+     ]
+    },
+    {
+     "inci": "Magnesium Hydroxide",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label adds '(Brucite*)' as derived source. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/35096-magnesium-hydroxide/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 1309-42-8); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Inorganic mineral; the Commission states inorganic and natural materials are not regarded as microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Oryza Sativa (Rice) Bran Wax",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/92539-oryza-sativa-bran-wax/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 8016-60-2); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Zinc Ricinoleate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label adds '(Ricinoleic Acid & Castor Oil*)' as derived source. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/38975-zinc-ricinoleate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 13040-19-2); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Diglycerin",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/75728-diglycerin/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 59113-36-9); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Polyglyceryl-2 Laurate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Polyglyceryl ester: a small oligomer, liquid/soluble ingredient, not a solid synthetic polymer particle. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/78783-polyglyceryl-2-laurate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 96499-68-2); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Triethyl Citrate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/80375-triethyl-citrate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 77-93-0); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Methylheptylglycerin",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/98733-methylheptylglycerin/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 182015-50-5); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hibar-natural-deodorant",
+   "leave_on": true,
+   "parfum_undisclosed": true,
+   "certs": [],
+   "obf_verified": false,
+   "ingredient_list_source": "https://hellohibar.com/products/regular-plastic-free-deodorant",
+   "ingredient_list_checked": "2026-11-30",
+   "ingredient_list_matches_expected": null,
+   "ingredients": [
+    {
+     "inci": "Caprylic/Capric Triglyceride",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label adds '(Coconut Oil & Glycerin*)' as derived source. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/74816-capryliccapric-triglyceride/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 73398-61-5); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Maranta Arundinacea (Arrowroot) Root Powder",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/87014-maranta-arundinacea-root-powder/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory; 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Helianthus Annuus (Sunflower) Seed Wax",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/92561-helianthus-annuus-seed-wax/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 1286686-34-7); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Lauryl Laurate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/56969-lauryl-laurate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 13945-76-1); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Cocos Nucifera (Coconut) Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/75444-cocos-nucifera-oil/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 8001-31-8); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Butyrospermum Parkii (Shea) Butter",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/84401-butyrospermum-parkii-butter/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 194043-92-0); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Sodium Bicarbonate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/37736-sodium-bicarbonate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 144-55-8); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Inorganic mineral; the Commission states inorganic and natural materials are not regarded as microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Magnesium Hydroxide",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label adds '(Brucite*)' as derived source. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/35096-magnesium-hydroxide/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 1309-42-8); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Inorganic mineral; the Commission states inorganic and natural materials are not regarded as microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Oryza Sativa (Rice) Bran Wax",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/92539-oryza-sativa-bran-wax/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 8016-60-2); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Natural Fragrance (Parfum)",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label says 'Natural Fragrance' with no components named; mapped to CosIng INCI 'PARFUM'. One ingredient list covers all five scents; no Bergamot & Cedar-specific list or named allergens found on the manufacturer page, so parfum_undisclosed=true and allergen left null (not 'above'). The scent name suggests bergamot/cedar materials; Citrus Aurantium Bergamia Peel Oil (Annex III/352) and Cedrus Atlantica materials (III/122) are 2023/1545 allergens, and bergamot oil is IFRA-relevant, but neither is declared, so nothing can be flagged. IFRA status cannot be assessed without named materials (ifra=null, unassessable).",
+     "sources": [
+      {
+       "name": "HiBAR product page (manufacturer)",
+       "url": "https://hellohibar.com/products/regular-plastic-free-deodorant",
+       "accessed": "2026-11-30",
+       "finding": "Ingredient list shows 'Natural Fragrance' only; variants Bergamot & Cedar, Lavender & Jasmine, Fresh Rain & Cucumber, Coconut & Vanilla, Mint & Eucalyptus share one list; no allergen names (linalool, limonene, citral, geraniol, coumarin, eugenol etc.) on page"
+      },
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/35851-parfum/",
+       "accessed": "2026-11-30",
+       "finding": "PARFUM in CosIng inventory (labelling term for odour materials); no annex record"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "'parfum', 'bergamot', 'Citrus aurantium bergamia', 'cedar', 'cedarwood', 'bergapten', 'methoxsalen' not found; 'fragrance' appears only in Methyl eugenol entry conditions; Furocoumarins entry exists (restricted) but no furocoumarin material is named on this label"
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Bergamot peel oil (III/352) and Cedrus atlantica materials (III/122) are listed allergens, but HiBAR does not name them for this variant -> cannot flag"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      }
+     ]
+    },
+    {
+     "inci": "Zinc Ricinoleate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Label adds '(Ricinoleic Acid & Castor Oil*)' as derived source. Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/38975-zinc-ricinoleate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 13040-19-2); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Triethyl Citrate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/80375-triethyl-citrate/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 77-93-0); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    },
+    {
+     "inci": "Methylheptylglycerin",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Listed in CosIng inventory (via cosingchecker.com mirror, not the EC site); no EU Annex II-VI record; not on Health Canada Hotlist; not a named EU fragrance allergen; not a microplastic. JP/KR lists not checked. ECHA SVHC/ED checks PARTIAL (site blocked).",
+     "sources": [
+      {
+       "name": "CosIng via CosIng Checker mirror (cosingchecker.com)",
+       "url": "https://cosingchecker.com/ingredients/98733-methylheptylglycerin/",
+       "accessed": "2026-11-30",
+       "finding": "In CosIng inventory (CAS 182015-50-5); 'EU annexes: Not listed' - no Annex II, III, IV, V or VI record linked"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-30",
+       "finding": "Not listed in prohibited or restricted tables (page 'Date modified 2026-11-23'; read via fetch-tool summary, direct download failed)"
+      },
+      {
+       "name": "ECHA REACH SVHC Candidate List",
+       "url": "https://echa.europa.eu/candidate-list-table",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: direct download blocked (HTTP 403); only ~50 visible rows readable via fetch tool; no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "ECHA Endocrine Disruptor Assessment List",
+       "url": "https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-30",
+       "finding": "PARTIAL CHECK: page states 121 entries; only 50 rows readable (direct download HTTP 403); no match in those rows. Not fully confirmed."
+      },
+      {
+       "name": "EU fragrance allergens incl. Reg. 2023/1545 (CosIng Checker mirror of Annex III)",
+       "url": "https://cosingchecker.com/allergens/",
+       "accessed": "2026-11-30",
+       "finding": "Not a named fragrance allergen in the Annex III allergen list incl. 2023/1545 additions"
+      },
+      {
+       "name": "European Commission page on Reg. (EU) 2023/2055 (microplastics restriction)",
+       "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions/commission-regulation-eu-20232055-restriction-microplastics-intentionally-added-products_en",
+       "accessed": "2026-11-30",
+       "finding": "Not a synthetic polymer (natural material / non-polymeric or oligomeric substance); the Commission states natural, biodegradable or soluble materials are not microplastics -> outside Reg. 2023/2055."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -17,10 +17,18 @@
  },
  {
   "slug": "hibar-natural-deodorant",
-  "name": "Natural Deodorant",
+  "name": "Natural Deodorant, Bergamot & Cedar",
   "brand": "HiBAR",
   "category": "deodorant",
-  "note": "Which HiBAR product to feature is unresolved: the regular bar only comes scented now, and the fragrance-free one is a different formula.",
+  "affiliate_link": "#",
+  "blurb": "HiBAR's plastic-free scented bar. The fragrance components aren't disclosed, so it scores a little lower than the fragrance-free version."
+ },
+ {
+  "slug": "hibar-fragrance-free-sensitive-deodorant",
+  "name": "Fragrance-Free Sensitive Deodorant",
+  "brand": "HiBAR",
+  "category": "deodorant",
+  "blurb": "HiBAR's fragrance-free, baking soda-free formula for sensitive skin.",
   "affiliate_link": "#"
  },
  {
