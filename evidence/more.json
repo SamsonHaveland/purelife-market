@@ -1,0 +1,1296 @@
+{
+ "products": [
+  {
+   "slug": "native-unscented-deodorant",
+   "leave_on": true,
+   "parfum_undisclosed": false,
+   "certs": [],
+   "obf_verified": false,
+   "ingredient_list_source": "https://www.nativecos.com/products/deodorant-stick?variant=47265696579758",
+   "ingredient_list_checked": "2026-11-29",
+   "ingredient_list_matches_expected": true,
+   "ingredients": [
+    {
+     "inci": "Caprylic/Capric Triglyceride",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (CAPRYLIC/CAPRIC TRIGLYCERIDE (ref 74816)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/74816-capryliccapric-triglyceride/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as CAPRYLIC/CAPRIC TRIGLYCERIDE (ref 74816); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Tapioca Starch",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (TAPIOCA STARCH (ref 60067)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/60067-tapioca-starch/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as TAPIOCA STARCH (ref 60067); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Stearyl Behenate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (STEARYL BEHENATE (ref 38321)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/38321-stearyl-behenate/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as STEARYL BEHENATE (ref 38321); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Magnesium Oxide",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (MAGNESIUM OXIDE (ref 35110)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/35110-magnesium-oxide/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as MAGNESIUM OXIDE (ref 35110); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Butyrospermum Parkii (Shea) Butter",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (BUTYROSPERMUM PARKII BUTTER (ref 84401)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/84401-butyrospermum-parkii-butter/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as BUTYROSPERMUM PARKII BUTTER (ref 84401); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Tribehenin",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (TRIBEHENIN (ref 38647)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/38647-tribehenin/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as TRIBEHENIN (ref 38647); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Cocos Nucifera (Coconut) Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (COCOS NUCIFERA OIL (ref 75444)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/75444-cocos-nucifera-oil/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as COCOS NUCIFERA OIL (ref 75444); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Piroctone Olamine",
+     "matched": true,
+     "prohibited": [],
+     "restricted": "unknown",
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "EU-approved preservative capped at 0.5% in leave-on products (Annex V/35); Native does not state its concentration, so compliance can't be confirmed. Also falls under Annex III/61 (ethanolamine salts: raw-material purity/nitrosamine conditions).",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/36604-piroctone-olamine/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng PIROCTONE OLAMINE (ref 36604), function anti-seborrheic/preservative, restriction III/61 and V/35"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/v/v-35-1-hydroxy-4-methyl-6-244-trimethylpentyl-2-pyridon-piroctone-olamine/",
+       "accessed": "2026-11-29",
+       "finding": "Annex V/35: max 1.0% rinse-off, 0.5% other products (leave-on)"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iii/iii-61-monoalkylamines-monoalkanolamines-and-their-salts/",
+       "accessed": "2026-11-29",
+       "finding": "Annex III/61: no nitrosating systems, min purity 99%, max secondary amine 0.5% (raw material), max nitrosamine 50 ug/kg"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Bisabolol",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (BISABOLOL (ref 74499)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/74499-bisabolol/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as BISABOLOL (ref 74499); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Oryza Sativa (Rice) Bran Wax",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (ORYZA SATIVA BRAN WAX (ref 92539)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/92539-oryza-sativa-bran-wax/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as ORYZA SATIVA BRAN WAX (ref 92539); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Zingiber Officinale (Ginger) Root Extract",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (ZINGIBER OFFICINALE ROOT EXTRACT (ref 60316)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/60316-zingiber-officinale-root-extract/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as ZINGIBER OFFICINALE ROOT EXTRACT (ref 60316); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "desert-essence-tea-tree-neem-toothpaste",
+   "leave_on": false,
+   "parfum_undisclosed": false,
+   "certs": [],
+   "obf_verified": false,
+   "ingredient_list_source": "https://www.desertessence.com/products/tea-tree-oil-neem-toothpaste-wintergreen",
+   "ingredient_list_checked": "2026-11-29",
+   "ingredient_list_matches_expected": null,
+   "ingredients": [
+    {
+     "inci": "Calcium Carbonate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Mild abrasive. Its only EU annex listing is Annex IV/124 (when used as colorant CI 77220, purity criteria); not used as a colorant here, so no restriction applies.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/32314-calcium-carbonate/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng CALCIUM CARBONATE (ref 32314), restriction IV/124 (as colorant CI 77220 only)"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iv/iv-124-ci-77220/",
+       "accessed": "2026-11-29",
+       "finding": "Annex IV/124 CI 77220: purity criteria per Directive 95/45/EC (E 170); colorant use only"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Glycerin (Plant)",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common humectant. Health Canada requires glycerin in oral/leave-on products to meet pharmacopoeia specs for diethylene glycol impurity \u2014 a raw-material purity rule, not a concentration cap, so not scored as restricted.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/34040-glycerin/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng GLYCERIN (ref 34040); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Restricted entry: oral and leave-on products must use raw material within an accepted pharmacopoeia spec for diethylene glycol (DEG); no max concentration"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Purified Water (Aqua)",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Water.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/31959-aqua/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as AQUA (ref 31959); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Melaleuca Alternifolia (Tea Tree) Leaf Water",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (MELALEUCA ALTERNIFOLIA LEAF WATER (ref 83326)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/83326-melaleuca-alternifolia-leaf-water/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as MELALEUCA ALTERNIFOLIA LEAF WATER (ref 83326); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Sodium Lauroyl Sarcosinate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Mild surfactant; no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/37941-sodium-lauroyl-sarcosinate/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as SODIUM LAUROYL SARCOSINATE (ref 37941); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Carrageenan (Plant)",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Seaweed-derived natural polymer; not a synthetic polymer microparticle; no restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/88730-carrageenan/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as CARRAGEENAN (ref 88730); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Gaultheria Procumbens (Wintergreen) Leaf Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": "unknown",
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "No restriction on the oil itself. Note: wintergreen oil is typically mostly methyl salicylate, which is restricted (EU Annex III/324: 2.52% in toothpaste; Health Canada max 1%), but the label does not name methyl salicylate or its level, so not flagged. IFRA not checked. Wintergreen oil is mostly methyl salicylate (EU Annex III/324, Health Canada Hotlist); concentration not stated, so scored as restricted-unknown, same as other wintergreen toothpastes.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/76348-gaultheria-procumbens-leaf-oil/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng GAULTHERIA PROCUMBENS LEAF OIL (ref 76348); no inventory restriction"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iii/iii-324-methyl-salicylate/",
+       "accessed": "2026-11-29",
+       "finding": "Context only: Annex III/324 methyl salicylate max 2.52% in toothpaste; not named on this label"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Wintergreen oil not listed by name; methyl salicylate (CAS 119-36-8) is restricted to max 1% (context only, not named on label)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Sodium Bicarbonate (Baking Soda)",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (SODIUM BICARBONATE (ref 37736)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/37736-sodium-bicarbonate/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as SODIUM BICARBONATE (ref 37736); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Melaleuca Alternifolia (Tea Tree) Leaf Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Tea tree oil; no EU annex entry, not a named 2023/1545 allergen, not on Health Canada Hotlist. IFRA not checked.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/40048-melaleuca-alternifolia-leaf-oil/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as MELALEUCA ALTERNIFOLIA LEAF OIL (ref 40048); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Melia Azadirachta Extract (Neem)",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Neem extract; no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/78089-melia-azadirachta-extract/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as MELIA AZADIRACHTA EXTRACT (ref 78089); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Sea Salt",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Salt; no restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/92507-sea-salt/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as SEA SALT (ref 92507); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "toms-of-maine-whole-care-peppermint",
+   "leave_on": false,
+   "parfum_undisclosed": false,
+   "certs": [],
+   "obf_verified": false,
+   "ingredient_list_source": "https://www.tomsofmaine.com/products/whole-care-peppermint-natural-toothpaste-with-fluoride",
+   "ingredient_list_checked": "2026-11-29",
+   "ingredient_list_matches_expected": null,
+   "ingredients": [
+    {
+     "inci": "Sodium Monofluorophosphate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": "within",
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 2,
+     "cosmos_raw": false,
+     "notes": "Fluoride active. EU Annex III/27 caps oral products at 0.15% F. Arithmetic: F share of Na2PO3F = 19.00/143.95 = 0.1320; 0.76% x 0.1320 = 0.100% F, which is <= 0.15%, so within. The 0.76% figure was supplied in the brief as label-stated; it is NOT shown on the tomsofmaine.com page (unverified there). At 0.1-0.15% F the EU requires a child-use warning. Health Canada's Hotlist says fluoride substances are 'not permitted in oral products' as cosmetics (fluoride toothpaste is regulated as a drug in Canada) \u2014 reported here, not scored as a prohibition.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/37971-sodium-monofluorophosphate/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng SODIUM MONOFLUOROPHOSPHATE (ref 37971), restriction III/27"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iii/iii-27-sodium-monofluorophosphate/",
+       "accessed": "2026-11-29",
+       "finding": "Annex III/27: oral products, max 0.15% calculated as F (total F from all permitted fluorine compounds); warning required at 0.1-0.15% F"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Restricted entry 'Fluoride containing substances' (incl. sodium monofluorophosphate, CAS 10163-15-2): (a) not permitted in oral products; (b) other products \u2014 no max stated"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Glycerin (Plant)",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common humectant. Health Canada requires glycerin in oral/leave-on products to meet pharmacopoeia specs for diethylene glycol impurity \u2014 a raw-material purity rule, not a concentration cap, so not scored as restricted.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/34040-glycerin/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng GLYCERIN (ref 34040); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Restricted entry: oral and leave-on products must use raw material within an accepted pharmacopoeia spec for diethylene glycol (DEG); no max concentration"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Water",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Water.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/31959-aqua/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as AQUA (ref 31959); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Calcium Carbonate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Mild abrasive. Its only EU annex listing is Annex IV/124 (when used as colorant CI 77220); not used as a colorant here, so no restriction applies.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/32314-calcium-carbonate/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng CALCIUM CARBONATE (ref 32314), restriction IV/124 (as colorant CI 77220 only)"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iv/iv-124-ci-77220/",
+       "accessed": "2026-11-29",
+       "finding": "Annex IV/124 CI 77220: purity criteria per Directive 95/45/EC (E 170); colorant use only"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Hydrated Silica",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Inorganic abrasive (not a synthetic polymer, so outside the microplastics rule); no restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/76428-hydrated-silica/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as HYDRATED SILICA (ref 76428); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Xylitol",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Common ingredient (XYLITOL (ref 38920)); no EU or Canadian restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/38920-xylitol/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as XYLITOL (ref 38920); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Natural Flavor",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Flavour blend. Tom's flavor-disclosure page (tomsofmaine.com/pages/flavor-disclosure) names its component for this product as Mentha Piperita (Peppermint) Oil, so the blend is disclosed (see next entry).",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/31992-aroma/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng AROMA (ref 31992) is the EU INCI for flavour; no restriction"
+      },
+      {
+       "name": "Tom's of Maine flavor disclosure (manufacturer)",
+       "url": "https://www.tomsofmaine.com/pages/flavor-disclosure",
+       "accessed": "2026-11-29",
+       "finding": "Whole Care Peppermint Anticavity Toothpaste: Mentha Piperita (Peppermint) Oil"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Mentha Piperita (Peppermint) Oil",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Disclosed component of 'Natural Flavor' (manufacturer's flavor-disclosure page, not the product ingredient list). It is a named EU allergen (Annex III/361, declare >0.01% in rinse-off), but the label does not name it and the level is unknown, so allergen left null for scorer review. IFRA not checked.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/84257-mentha-piperita-oil/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng MENTHA PIPERITA OIL (ref 84257); no inventory restriction"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iii/iii-361-mentha-piperita-oil/",
+       "accessed": "2026-11-29",
+       "finding": "Annex III/361 (Reg. 2023/1545): declare when >0.001% leave-on / >0.01% rinse-off"
+      },
+      {
+       "name": "Tom's of Maine flavor disclosure (manufacturer)",
+       "url": "https://www.tomsofmaine.com/pages/flavor-disclosure",
+       "accessed": "2026-11-29",
+       "finding": "Listed as the flavor component of Whole Care Peppermint Anticavity Toothpaste"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Lauryl Glucoside",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Mild sugar-based surfactant; no restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/56967-lauryl-glucoside/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as LAURYL GLUCOSIDE (ref 56967); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Disodium Cocoyl Glutamate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Mild surfactant; no restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/75827-disodium-cocoyl-glutamate/",
+       "accessed": "2026-11-29",
+       "finding": "Listed in CosIng inventory as DISODIUM COCOYL GLUTAMATE (ref 75827); no annex restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Zinc Citrate",
+     "matched": true,
+     "prohibited": [],
+     "restricted": "unknown",
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "EU Annex III/24 caps water-soluble zinc salts at 1% (as zinc); Tom's doesn't state the level, so compliance can't be confirmed. Not on Health Canada Hotlist.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/80748-zinc-citrate/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng ZINC CITRATE (ref 80748), restriction III/24"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iii/iii-24-zinc-acetate-zinc-chloride-zinc-gluconate-zinc-glutamate/",
+       "accessed": "2026-11-29",
+       "finding": "Annex III/24 water-soluble zinc salts: max 1% as zinc"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Rebaudioside A",
+     "matched": true,
+     "prohibited": [],
+     "restricted": null,
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 0,
+     "cosmos_raw": false,
+     "notes": "Stevia sweetener; the manufacturer page spells it 'Rebaudisoside A' (typo), matched to CosIng REBAUDIOSIDE A. No restriction found.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/91737-rebaudioside-a/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng REBAUDIOSIDE A (ref 91737); no restriction"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    },
+    {
+     "inci": "Sodium Hydroxide",
+     "matched": true,
+     "prohibited": [],
+     "restricted": "unknown",
+     "svhc": false,
+     "ed": false,
+     "allergen": null,
+     "microplastic": null,
+     "ifra": null,
+     "concern_sources": 1,
+     "cosmos_raw": false,
+     "notes": "pH adjuster. EU Annex III/15a limits 'other uses as pH adjuster' to finished-product pH 11; Tom's doesn't state pH, so compliance can't be confirmed. Not on Health Canada Hotlist.",
+     "sources": [
+      {
+       "name": "CosIng (via cosingchecker.com mirror API)",
+       "url": "https://cosingchecker.com/ingredients/37890-sodium-hydroxide/",
+       "accessed": "2026-11-29",
+       "finding": "CosIng SODIUM HYDROXIDE (ref 37890), restriction III/15a"
+      },
+      {
+       "name": "EU 1223/2009 annex entry (via cosingchecker.com mirror)",
+       "url": "https://cosingchecker.com/annex/iii/iii-15a-potassium-hydroxide-sodium-hydroxide/",
+       "accessed": "2026-11-29",
+       "finding": "Annex III/15a: (d) other uses as pH adjuster \u2014 up to pH 11"
+      },
+      {
+       "name": "Health Canada Cosmetic Ingredient Hotlist",
+       "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/cosmetics/cosmetic-ingredient-hotlist-prohibited-restricted-ingredients/hotlist.html",
+       "accessed": "2026-11-29",
+       "finding": "Not listed on Hotlist (page modified 2026-11-23)"
+      },
+      {
+       "name": "ECHA SVHC Candidate List / ED Assessment List",
+       "url": "https://echa.europa.eu/candidate-list-table ; https://echa.europa.eu/ed-assessment",
+       "accessed": "2026-11-29",
+       "finding": "Not found, but only a partial copy of each list was retrievable (direct access returned HTTP 403); not fully verified"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

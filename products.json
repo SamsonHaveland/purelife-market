@@ -1,12 +1,81 @@
 [
-  {"slug": "humble-simply-unscented-baking-soda-free", "name": "Simply Unscented Deodorant (Baking Soda-Free)", "brand": "Humble", "category": "deodorant", "blurb": "Four ingredients, no fragrance and no baking soda. About as simple as a deodorant gets.", "affiliate_link": "#"},
-  {"slug": "hume-all-body-deodorant-fragrance-free", "name": "All Body Deodorant, Fragrance Free", "brand": "Hume", "category": "deodorant", "blurb": "A fragrance-free, baking soda-free deodorant made to use anywhere on the body.", "affiliate_link": "#"},
-  {"slug": "hibar-natural-deodorant", "name": "Natural Deodorant", "brand": "HiBAR", "category": "deodorant", "note": "Which HiBAR product to feature is unresolved: the regular bar only comes scented now, and the fragrance-free one is a different formula.", "affiliate_link": "#"},
-  {"slug": "native-unscented-deodorant", "name": "Unscented Deodorant", "brand": "Native", "category": "deodorant", "note": "Ingredient list needs a manufacturer source before scoring.", "affiliate_link": "#"},
-  {"slug": "based-bodyworks-bergamot-vanilla-deodorant", "name": "Bergamot & Vanilla Deodorant", "brand": "Based Bodyworks", "category": "deodorant", "note": "Fragrance components not disclosed by the manufacturer.", "affiliate_link": "#"},
-  {"slug": "dr-squatch-alpine-sage-deodorant", "name": "Alpine Sage Deodorant", "brand": "Dr. Squatch", "category": "deodorant", "note": "Ingredient list not yet retrieved.", "affiliate_link": "#"},
-  {"slug": "davids-whitening-antiplaque-toothpaste", "name": "Premium Natural Toothpaste, Peppermint", "brand": "Davids", "category": "toothpaste", "blurb": "Fluoride-free, SLS-free toothpaste with a short, plant-forward ingredient list.", "affiliate_link": "#"},
-  {"slug": "dr-bronners-all-one-peppermint-toothpaste", "name": "All-One Toothpaste, Peppermint", "brand": "Dr. Bronner's", "category": "toothpaste", "blurb": "A fluoride-free, SLS-free toothpaste made with organic ingredients.", "affiliate_link": "#"},
-  {"slug": "toms-of-maine-whole-care-peppermint", "name": "Whole Care Peppermint Toothpaste", "brand": "Tom's of Maine", "category": "toothpaste", "note": "Not yet scored.", "affiliate_link": "#"},
-  {"slug": "desert-essence-tea-tree-neem-toothpaste", "name": "Tea Tree & Neem Toothpaste", "brand": "Desert Essence", "category": "toothpaste", "note": "Ingredient list needs a manufacturer source before scoring.", "affiliate_link": "#"}
+ {
+  "slug": "humble-simply-unscented-baking-soda-free",
+  "name": "Simply Unscented Deodorant (Baking Soda-Free)",
+  "brand": "Humble",
+  "category": "deodorant",
+  "blurb": "Four ingredients, no fragrance and no baking soda. About as simple as a deodorant gets.",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "hume-all-body-deodorant-fragrance-free",
+  "name": "All Body Deodorant, Fragrance Free",
+  "brand": "Hume",
+  "category": "deodorant",
+  "blurb": "A fragrance-free, baking soda-free deodorant made to use anywhere on the body.",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "hibar-natural-deodorant",
+  "name": "Natural Deodorant",
+  "brand": "HiBAR",
+  "category": "deodorant",
+  "note": "Which HiBAR product to feature is unresolved: the regular bar only comes scented now, and the fragrance-free one is a different formula.",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "native-unscented-deodorant",
+  "name": "Unscented Deodorant",
+  "brand": "Native",
+  "category": "deodorant",
+  "affiliate_link": "#",
+  "blurb": "Native's fragrance-free stick, with no baking soda in the current formula."
+ },
+ {
+  "slug": "based-bodyworks-bergamot-vanilla-deodorant",
+  "name": "Bergamot & Vanilla Deodorant",
+  "brand": "Based Bodyworks",
+  "category": "deodorant",
+  "note": "Fragrance components not disclosed by the manufacturer.",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "dr-squatch-alpine-sage-deodorant",
+  "name": "Alpine Sage Deodorant",
+  "brand": "Dr. Squatch",
+  "category": "deodorant",
+  "note": "Ingredient list needs a direct check against the manufacturer page before scoring.",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "davids-whitening-antiplaque-toothpaste",
+  "name": "Premium Natural Toothpaste, Peppermint",
+  "brand": "Davids",
+  "category": "toothpaste",
+  "blurb": "Fluoride-free, SLS-free toothpaste with a short, plant-forward ingredient list.",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "dr-bronners-all-one-peppermint-toothpaste",
+  "name": "All-One Toothpaste, Peppermint",
+  "brand": "Dr. Bronner's",
+  "category": "toothpaste",
+  "blurb": "A fluoride-free, SLS-free toothpaste made with organic ingredients.",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "toms-of-maine-whole-care-peppermint",
+  "name": "Whole Care Peppermint Toothpaste",
+  "brand": "Tom's of Maine",
+  "category": "toothpaste",
+  "affiliate_link": "#"
+ },
+ {
+  "slug": "desert-essence-tea-tree-neem-toothpaste",
+  "name": "Tea Tree & Neem Toothpaste",
+  "brand": "Desert Essence",
+  "category": "toothpaste",
+  "affiliate_link": "#",
+  "blurb": "Tea tree and neem toothpaste with a wintergreen flavor and a short ingredient list."
+ }
 ]
