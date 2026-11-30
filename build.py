@@ -82,11 +82,13 @@ def page(path, title, desc, body, noindex=False):
 <link rel="canonical" href="{canon}">{robots}
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}"><meta property="og:type" content="website">
+<meta property="og:image" content="{SITE}/purelife-social.png"><meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css"></head><body>
 {'<div class="preview-bar">Preview build: draft products shown. Not public.</div>' if SHOW_DRAFTS else ''}
-<header class="wrap head"><a class="logo" href="/">purelife<span class="dot"></span></a>
+<header class="wrap head"><a class="logo" href="/"><img src="/purelife-master.svg" alt="purelife.market" width="184" height="50"></a>
 <nav>{NAV}<a href="/how-we-score/">How we score</a></nav></header>
 <main class="wrap">{body}</main>
 <footer class="wrap foot"><p>Scores are from the Yuka app, checked in-app on the date shown. purelife.market is independent and not affiliated with Yuka.</p>
@@ -106,6 +108,8 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copy(ROOT / "style.css", OUT / "style.css")
+    for f in (ROOT / "static").iterdir():
+        shutil.copy(f, OUT / f.name)
 
     empty = '<p class="empty">Our first verified picks are being checked now. Nothing appears here until its Yuka score has been confirmed in the app.</p>'
     grid = lambda ps: f'<div class="grid">{"".join(card(p) for p in ps)}</div>' if ps else empty

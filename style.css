@@ -15,8 +15,8 @@ main section{margin:80px 0}
 .sub{font-size:18px;max-width:640px}
 .preview-bar{background:var(--amber);color:#fff;text-align:center;font-size:13px;padding:6px}
 .head{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
-.logo{font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:26px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;position:relative}
-.dot{display:inline-block;width:5px;height:5px;background:var(--euc);margin-left:2px}
+.logo{display:block;line-height:0}.logo img{height:50px;width:auto}
+
 nav{display:flex;flex-wrap:wrap;gap:20px}nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
 nav a:hover{color:var(--euc)}
 .hero{padding:40px 0 0}.hero h1{font-size:52px}
@@ -44,4 +44,4 @@ main>h1:first-child,main>.draft+p{margin-top:48px}
 main>h1:first-child~p{max-width:720px}
 .foot{border-top:1px solid var(--line);margin-top:80px;padding-top:32px;padding-bottom:48px;font-size:14px}
 .foot a{margin-right:16px}
-@media(max-width:640px){.wrap{padding:0 16px}main section{margin:48px 0}.hero h1{font-size:38px}h1{font-size:30px}}
+@media(max-width:640px){.logo img{height:40px}.wrap{padding:0 16px}main section{margin:48px 0}.hero h1{font-size:38px}h1{font-size:30px}}
